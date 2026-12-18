@@ -1,0 +1,11 @@
+# Python bytecode
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Private cryptographic signing key (NEVER commit or distribute)
+keys/admin_private.pem
+
+# Local runtime databases and demo license files
+data/*.db
+data/*.dat
